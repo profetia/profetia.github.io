@@ -4,24 +4,24 @@ menu = "main"
 weight = 1
 +++
 
-# A match made in heaven
+# Hallöchen! I'm Linshu.
 
-There is a website obesity crisis. Bloated websites full of scripts, ads, and trackers are slowing your readers down every time they try to read your well-crafted content.
+I’m a cat chasing planes.
 
-Hugo Bear Blog is all you need to build a fantastic and optimized site or blog. It works perfectly on **any** viewing device. All you need to focus on is writing good content.
+I write Rust, spend a lot of time in my own head, and have a habit of turning “how does this work?” into “why does it work this way?” There goes the afternoon. I’m a workaholic on occasion.
 
-[Go to the original bear blog](https://bearblog.dev/).
+I like going somewhere new, walking around a city until I forget what street I’m on, and taking photos along the way. If a plane goes by, I’ll probably look up.
 
----
+My name in Chinese is 杨林树. There are four 木 (meaning “wood”) tucked into those three characters. Swap the two characters in my given name and you get 树林, which means “woods.” That’s really a lot of wood. Feel free to call me Linshu, 林树, or 树林.
 
-What happens when you combine the worlds' fastest, most lightweight static site generator with a design theme built to provide you with free, no-nonsense, super-fast blogging capabilities?
+### Elsewhere
 
-**Use this theme, and find out!**
+- [Email](mailto:ly4ng@outlook.com)
+- [Résumé](/cv.pdf)
+- [GitHub](https://github.com/profetia)
+- [LinkedIn](https://www.linkedin.com/in/ly4ng/)
+- [小红书](https://www.xiaohongshu.com/user/profile/66f11b7e000000001e009b72)
+- [Unsplash](https://unsplash.com/@ly4ng)
+- [TOGAPhotos](https://togaphotos.com/user/141614)
 
-Made with 💟 by [Jan Raasch](https://www.janraasch.com).
-
----
-
-Simply publish content online, grow an audience, and keep your pages tiny, fast, and **optimized for search engines**.
-
-Each page is ~5kb, and you can **host your blog yourself**.
+About the favicon of this website, that’s me getting blown away by the jet blast from an EVA Air Cargo B777’s GE90 engine at Xiamen Gaoqi International Airport (XMN/ZSAM).

@@ -1,6 +1,6 @@
 +++
 title = "Hugo"
-menu = "main"
+draft = true
 weight = 10
 +++
 

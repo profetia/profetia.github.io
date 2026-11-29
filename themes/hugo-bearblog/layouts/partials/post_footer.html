@@ -1,4 +1,4 @@
-{{ if eq .Type "blog" }}{{ if (.Param "enablePostNavigator")}}
+{{ if eq .Type "posts" }}{{ if (.Param "enablePostNavigator")}}
 {{- partial "post_navigator.html" . -}}
 {{ end }}{{ end }}
 

@@ -1,6 +1,6 @@
 +++
 title = "Bear"
-menu = "main"
+draft = true
 weight = 20
 +++
 
