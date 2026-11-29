@@ -7,6 +7,7 @@
       {{ .Date.Format (default "02 Jan, 2006" .Site.Params.dateFormat) }}
     </time>
   </i>
+  ({{ .WordCount }} {{ cond (eq .WordCount 1) "word" "words" }}{{ with .ReadingTime }}, {{ . }} min read{{ end }})
 </p>
 {{ end }}{{ end }}
 <content>

@@ -10,6 +10,7 @@ title = "Linshu Yang"
 author = "Linshu Yang"
 copyright = "Copyright © 2026, Linshu Yang."
 locale = "en-US"
+hasCJKLanguage = true
 
 # Generate a nice robots.txt for SEO
 enableRobotsTXT = true
