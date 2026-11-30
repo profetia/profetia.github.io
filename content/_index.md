@@ -24,4 +24,4 @@ My name in Chinese is 杨林树. There are four 木 (meaning “wood”) tucked 
 - [Unsplash](https://unsplash.com/@ly4ng)
 - [TOGAPhotos](https://togaphotos.com/user/141614)
 
-About the favicon of this website, that’s me getting blown away by the jet blast from an EVA Air Cargo B777’s GE90 engine at Xiamen Gaoqi International Airport (XMN/ZSAM).
+About the favicon of this website, that’s me getting blown away by the jet blast from an EVA Air Cargo B777 (B-16783)’s GE90 engine at Xiamen Gaoqi International Airport (XMN/ZSAM).
